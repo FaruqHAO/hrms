@@ -22,6 +22,7 @@ jobs:
   build:
     name: Build HRMS (Frappe v16)
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - name: Checkout HRMS deployment repository
         uses: actions/checkout@v4
